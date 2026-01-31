@@ -1,0 +1,16 @@
+C:\Users\user\source\repos\FilesPressure\FilesPressure\bin\Release\net8.0-windows\FilesPressure.exe
+C:\Users\user\source\repos\FilesPressure\FilesPressure\bin\Release\net8.0-windows\FilesPressure.deps.json
+C:\Users\user\source\repos\FilesPressure\FilesPressure\bin\Release\net8.0-windows\FilesPressure.runtimeconfig.json
+C:\Users\user\source\repos\FilesPressure\FilesPressure\bin\Release\net8.0-windows\FilesPressure.dll
+C:\Users\user\source\repos\FilesPressure\FilesPressure\bin\Release\net8.0-windows\FilesPressure.pdb
+C:\Users\user\source\repos\FilesPressure\FilesPressure\obj\Release\net8.0-windows\FilesPressure.Form1.resources
+C:\Users\user\source\repos\FilesPressure\FilesPressure\obj\Release\net8.0-windows\FilesPressure.csproj.GenerateResource.cache
+C:\Users\user\source\repos\FilesPressure\FilesPressure\obj\Release\net8.0-windows\FilesPressure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\FilesPressure\FilesPressure\obj\Release\net8.0-windows\FilesPressure.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\FilesPressure\FilesPressure\obj\Release\net8.0-windows\FilesPressure.AssemblyInfo.cs
+C:\Users\user\source\repos\FilesPressure\FilesPressure\obj\Release\net8.0-windows\FilesPressure.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\FilesPressure\FilesPressure\obj\Release\net8.0-windows\FilesPressure.dll
+C:\Users\user\source\repos\FilesPressure\FilesPressure\obj\Release\net8.0-windows\refint\FilesPressure.dll
+C:\Users\user\source\repos\FilesPressure\FilesPressure\obj\Release\net8.0-windows\FilesPressure.pdb
+C:\Users\user\source\repos\FilesPressure\FilesPressure\obj\Release\net8.0-windows\FilesPressure.genruntimeconfig.cache
+C:\Users\user\source\repos\FilesPressure\FilesPressure\obj\Release\net8.0-windows\ref\FilesPressure.dll
